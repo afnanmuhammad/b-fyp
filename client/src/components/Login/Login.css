@@ -1,0 +1,232 @@
+.mainDiv{
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    align-items: center;
+    height: 100vh;
+    width: 100%;
+}
+
+.left{
+    background-image: url('../../assets/Ellipsee.svg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 100vh;
+    width: 100%;
+    padding-right: 20%;
+    background-color: #163999;
+}
+.leftMain{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url('../../assets/Ellipse.svg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 100vh;
+    width: 100%;
+}
+
+.rightlogin{
+    display: flex;
+    justify-content: start;
+    height: 100%;
+    align-items: start;
+    flex-direction: column;
+}
+.loginRightMain{
+    display: flex;
+    flex-direction: column;
+    padding-left: 5%;
+    width: 100%;
+    height: 100%;
+}
+.topforDesk{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url('../../assets/logintopDesk.svg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 100%;
+    width: 100%;
+}
+.footerforDesk{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url('../../assets/loginFooterDesk.svg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 100%;
+    width: 100%;
+}
+.logoLogin{
+    display: flex;
+    align-self: center;
+    height: 450px;
+    width: 250px;
+}
+
+
+
+.righth{
+    font-family: Inter;
+font-size: 86.8px;
+font-weight: 600;
+line-height: 105.05px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+color: #343C6A;
+}
+.form{
+display: flex;
+justify-content: center;
+flex-direction: column;
+width: 100%;
+}
+.loginInput{
+    color:#808080;
+    border: solid #343C6A 1px;
+    padding: 10px 10px 10px 20px;
+    border-radius: 20px;
+    width: 83%;
+    font-family: Inter;
+font-size: 16px;
+font-weight: 400;
+line-height: 19.36px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+outline: none;
+margin-top: 15px;
+}
+
+.loginButton{
+padding: 10px 10px;
+margin-top: 20px;
+border-radius: 20px;
+width: 83%;
+opacity: 0px;
+font-weight: bold;
+font-family: Inter;
+font-size: 24px;
+line-height: 29.05px;
+text-align: center;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+background: linear-gradient(107.38deg, #123288 2.61%, #295EEC 101.2%);
+color: white;
+}
+.mobileFooter{
+    display: none;
+}
+.moblieLoginlogoDiv{
+   display: none;
+}
+
+@media screen and (max-width: 480px) {
+    .left {
+    display: none;
+    }
+    .topforDesk,.footerforDesk{
+        display: none;
+    }
+    .mainDiv{
+        display: flex;
+        flex-direction: column;
+        height: 100vh;
+        justify-content: start;
+        width: 100%;
+        padding: 0;
+    }
+    
+    .rightlogin{
+        display: flex;
+        justify-content: start; 
+        align-items: start; 
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        padding: 0;
+    }
+    .moblieLoginlogoDiv{
+        margin: 0;
+        padding: 0;
+        background-image: url('../../assets/mobileTop.svg');
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 50%;
+        width: 100%;
+    }
+    .logoLoginmobile{
+        height: 70%;
+        width: 250px;
+    }
+    .righth{
+        display: none;
+    }
+    .form{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        /* border: solid black 1px; */
+    }
+    
+.loginInput{
+    color:#808080;
+    border: solid #343C6A 1px;
+    padding: 10px 10px 10px 20px;
+    border-radius: 20px;
+    width: 250px;
+    font-family: Inter;
+font-size: 16px;
+font-weight: 400;
+line-height: 19.36px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+outline: none;
+margin-top: 15px;
+}
+
+.loginButton{
+padding: 10px 10px;
+margin-top: 20px;
+border-radius: 20px;
+/* width: 80%; */
+width: 250px;
+opacity: 0px;
+font-weight: bold;
+font-family: Inter;
+font-size: 24px;
+line-height: 29.05px;
+text-align: center;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+background: linear-gradient(107.38deg, #123288 2.61%, #295EEC 101.2%);
+color: white;
+}
+    .mobileFooter{
+        margin: 0;
+        padding: 0;
+        background-image: url('../../assets/wave.svg');
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        display: block;
+        height: 30%;
+        width: 100%;
+        /* border: solid black 1px; */
+    }
+  
+  }

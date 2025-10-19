@@ -1,0 +1,27 @@
+.App {
+    display: grid;
+    overflow: hidden;
+    grid-template-columns: 1fr 4fr;
+  }
+  .containt{
+    padding: 0;
+  }
+  .mainBody{
+    background-color:#f5f7fa ;
+    padding: 1.5% 2% 0.5% 2%;
+  }
+  
+  @media screen and (max-width: 480px) {
+  
+    .navbar {
+      display: none;
+    }
+  
+    .App {
+      display: block;
+    }
+  
+  }
+
+
+
