@@ -1,0 +1,77 @@
+.pointOfSaleMainDiv {
+   display: grid;
+   grid-template-columns: 2fr 1fr;
+   gap: 10px;
+   overflow-x: auto;
+}
+
+.cartDivMain {
+   display: flex;
+   flex-direction: column;
+   gap: 10px;
+   padding-top: 4px;
+   padding-right: 2px;
+}
+
+.tableNameSelectCust {
+   font-family: Inter;
+   font-size: 16px;
+   font-weight: 600;
+   line-height: 26.63px;
+   text-align: left;
+   text-underline-position: from-font;
+   text-decoration-skip-ink: none;
+   color: #343C6A;
+}
+
+.cartSelectorDiv {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   flex-direction: row;
+}
+.tableButtonAddCust{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   text-align: center;
+   padding: 5px 17px;
+   border-radius: 10px;
+   font-family: Inter;
+   font-size: 16px;
+   font-weight: 700;
+   text-underline-position: from-font;
+   text-decoration-skip-ink: none;
+   color: white;
+}
+.cartFooter{
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   flex-direction: row;
+}
+
+
+
+@media screen and (max-width: 480px) {
+   .pointOfSaleMainDiv {
+      display: grid;
+      grid-template-columns: 1fr; 
+      grid-auto-rows: minmax(100px, auto); 
+      gap: 10px;
+      overflow-x: auto; 
+   }
+   .cartDivMain {
+      display: flex;
+      max-width: 100%;
+      flex-direction: column;
+      gap: 10px;
+      padding-top: 4px;
+      padding-right: 2px;
+      overflow: hidden;
+   }
+   .tableCart{
+      max-width: 100%;
+      overflow: auto;
+   }
+}

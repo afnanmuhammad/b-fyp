@@ -1,0 +1,229 @@
+{
+    "info": {
+        "name": "Shop Management API",
+        "description": "API for managing shop inventory, sales, and other operations",
+        "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+    },
+    "item": [
+        {
+            "name": "Category",
+            "item": [
+                {
+                    "name": "Create Category",
+                    "request": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"name\": \"Electronics\"}"
+                        },
+                        "url": {
+                            "raw": "http://localhost:5000/api/categories",
+                            "protocol": "http",
+                            "host": [
+                                "localhost"
+                            ],
+                            "port": "5000",
+                            "path": [
+                                "api",
+                                "categories"
+                            ]
+                        }
+                    }
+                },
+                {
+                    "name": "Get All Categories",
+                    "request": {
+                        "method": "GET",
+                        "url": {
+                            "raw": "http://localhost:5000/api/categories",
+                            "protocol": "http",
+                            "host": [
+                                "localhost"
+                            ],
+                            "port": "5000",
+                            "path": [
+                                "api",
+                                "categories"
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "name": "Customer",
+            "item": [
+                {
+                    "name": "Create Customer",
+                    "request": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"name\": \"John Doe\",\"phone\": \"123-456-7890\"}"
+                        },
+                        "url": {
+                            "raw": "http://localhost:5000/api/customers",
+                            "protocol": "http",
+                            "host": [
+                                "localhost"
+                            ],
+                            "port": "5000",
+                            "path": [
+                                "api",
+                                "customers"
+                            ]
+                        }
+                    }
+                },
+                {
+                    "name": "Get All Customers",
+                    "request": {
+                        "method": "GET",
+                        "url": {
+                            "raw": "http://localhost:5000/api/customers",
+                            "protocol": "http",
+                            "host": [
+                                "localhost"
+                            ],
+                            "port": "5000",
+                            "path": [
+                                "api",
+                                "customers"
+                            ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "name": "Ledger",
+            "item": [
+                {
+                    "name": "Create Ledger Entry",
+                    "request": {
+                        "method": "POST",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"transactions\": [{\"description\": \"Sale of product\",\"amount\": 150}]}"
+                        },
+                        "url": {
+                            "raw": "http://localhost:5000/api/ledgers",
+                            "protocol": "http",
+                            "host": [
+                                "localhost"
+                            ],
+                            "port": "5000",
+                            "path": [
+                                "api",
+                                "ledgers"
+                            ]
+                        }
+                    }
+                },
+                {
+                    "name": "Get All Ledger Entries",
+                    "request": {
+                        "method": "GET",
+                        "url": {
+                            "raw": "http://localhost:5000/api/ledgers",
+                            "protocol": "http",
+                            "host": [
+                                "localhost"
+                            ],
+                            "port": "5000",
+                            "path": [
+                                "api",
+                                "ledgers"
+                            ]
+                        }
+                    }
+                },
+                {
+                    "name": "Get Ledger Entry by ID",
+                    "request": {
+                        "method": "GET",
+                        "url": {
+                            "raw": "http://localhost:5000/api/ledgers/{{ledgerId}}",
+                            "protocol": "http",
+                            "host": [
+                                "localhost"
+                            ],
+                            "port": "5000",
+                            "path": [
+                                "api",
+                                "ledgers",
+                                "{{ledgerId}}"
+                            ]
+                        }
+                    }
+                },
+                {
+                    "name": "Update Ledger Entry",
+                    "request": {
+                        "method": "PUT",
+                        "header": [
+                            {
+                                "key": "Content-Type",
+                                "value": "application/json"
+                            }
+                        ],
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{\"transactions\": [{\"description\": \"Updated sale of product\",\"amount\": 200}]}"
+                        },
+                        "url": {
+                            "raw": "http://localhost:5000/api/ledgers/{{ledgerId}}",
+                            "protocol": "http",
+                            "host": [
+                                "localhost"
+                            ],
+                            "port": "5000",
+                            "path": [
+                                "api",
+                                "ledgers",
+                                "{{ledgerId}}"
+                            ]
+                        }
+                    }
+                },
+                {
+                    "name": "Delete Ledger Entry",
+                    "request": {
+                        "method": "DELETE",
+                        "url": {
+                            "raw": "http://localhost:5000/api/ledgers/{{ledgerId}}",
+                            "protocol": "http",
+                            "host": [
+                                "localhost"
+                            ],
+                            "port": "5000",
+                            "path": [
+                                "api",
+                                "ledgers",
+                                "{{ledgerId}}"
+                            ]
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}
