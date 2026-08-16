@@ -1,9 +1,9 @@
 import React from 'react';
-import '../header/header.css';
+import './header.css';
 import { useState } from 'react';
 import { NavLink } from 'react-router-dom';
 import SearchRoundedIcon from '@mui/icons-material/SearchRounded';
-import Profile from '../../assets/profile.jpeg';
+import Profile from '../assets/profile.jpeg';
 import Tooltip from '@mui/material/Tooltip';
 import MenuRoundedIcon from '@mui/icons-material/MenuRounded';
 import sidelogo from '../assets/logoSideNav.svg';
